@@ -1,0 +1,10 @@
+[project]
+name = "syrex-visualizer"
+version = "0.1.0"
+description = "Syrex-style nightcore visualizer and thumbnail generator"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "pillow>=12.2.0",
+]

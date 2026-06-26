@@ -1,0 +1,14 @@
+.venv/
+output/
+models/
+_analysis/
+__pycache__/
+
+# Large media/example assets
+*.wav
+*.mp3
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.viz
